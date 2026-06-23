@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录 - 全维百科</title>
+    <link rel="stylesheet" href="/styles/tokens.css">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/components.css">
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <div class="auth-wrap">
+          <svg class="magic-circle" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="ring ring-outer" cx="50" cy="50" r="46"></circle>
+            <g class="glyph">
+              <polygon points="50,12 83,68 17,68"></polygon>
+              <polygon points="50,88 17,32 83,32"></polygon>
+            </g>
+            <circle class="ring ring-mid" cx="50" cy="50" r="36"></circle>
+            <circle class="ring ring-inner" cx="50" cy="50" r="22"></circle>
+            <g class="glyph">
+              <rect x="34" y="34" width="32" height="32" rx="2"
+                    transform="rotate(45 50 50)"></rect>
+            </g>
+            <circle class="core" cx="50" cy="50" r="6"></circle>
+          </svg>
+
+          <form class="auth-card" action="user.html" method="get">
+            <h1>登录全维百科</h1>
+            <div class="auth-field">
+              <label for="user">用户名</label>
+              <input type="text" id="user" name="user" autocomplete="username" placeholder="输入用户名">
+            </div>
+            <div class="auth-field">
+              <label for="pass">密码</label>
+              <input type="password" id="pass" name="pass" autocomplete="current-password" placeholder="输入密码">
+            </div>
+            <button type="submit" class="auth-submit">登录</button>
+            <p class="auth-alt">还没有账号？<a href="#">立即注册</a></p>
+          </form>
+        </div>
+      </main>
+    </div>
+    <footer>
+      <div class="footer-card">
+        <div class="container">
+          <div class="footer-brand">
+            <div>
+              <p>版权所有 &copy; 2026 - 现在。</p>
+              <p>本站的全部文字在 CC BY-SA 4.0 之条款下提供。</p>
+            </div>
+            <div class="footer-logo">
+              <img src="/images/main-logo.svg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

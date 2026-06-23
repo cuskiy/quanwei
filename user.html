@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户中心 - 全维百科</title>
+    <link rel="stylesheet" href="/styles/tokens.css">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/components.css">
+  </head>
+  <body>
+    <div class="container">
+      <input type="checkbox" id="nav-drawer" class="nav-toggle">
+      <header class="site-head">
+        <label class="menu-btn" for="nav-drawer" role="button">
+          <svg viewBox="0 0 24 24" width="2rem" height="2rem" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </label>
+        <h1 class="site-title">用户中心</h1>
+        <nav class="dropdown-menu">
+          <div class="menu-group">
+            <span class="menu-label">账号</span>
+            <ul>
+              <li><a href="#">编辑资料</a></li>
+              <li><a href="#">账号设置</a></li>
+              <li><a href="/login.html">退出登录</a></li>
+            </ul>
+          </div>
+          <div class="menu-group">
+            <span class="menu-label">全站</span>
+            <ul>
+              <li><a href="/">网站首页</a></li>
+              <li><a href="/category.html">历史新闻</a></li>
+              <li><a href="/login.html">用户中心</a></li>
+            </ul>
+          </div>
+        </nav>
+      </header>
+      <main>
+        <section class="profile-head">
+          <div class="profile-avatar"><img src="/images/avatar.jpg" alt="user-avater"></div>
+          <div class="profile-meta">
+            <h1 class="profile-name">Admin<span class="profile-role">管理员</span></h1>
+            <p class="profile-handle">@wiki_user · 2024 年 3 月加入</p>
+          </div>
+        </section>
+        <p class="profile-bio">全维百科创始人。</p>
+
+        <div class="profile-stats">
+          <div class="stat-card">
+            <div class="stat-num">128</div>
+            <div class="stat-label">编辑次数</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">7</div>
+            <div class="stat-label">创建条目</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">42</div>
+            <div class="stat-label">讨论参与</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">365</div>
+            <div class="stat-label">活跃天数</div>
+          </div>
+        </div>
+
+        <section class="profile-section">
+          <h2>近期贡献</h2>
+          <div class="contrib-list">
+            <div class="contrib-item">
+              <span class="contrib-date">06-20</span>
+              <span class="contrib-text">编辑了条目 <a href="/wiki/bb.html">蚌埠</a>，补充“交通”一节。</span>
+            </div>
+            <div class="contrib-item">
+              <span class="contrib-date">06-15</span>
+              <span class="contrib-text">在 <a href="/wiki/qm.html">中国历史</a> 的讨论页参与了关于夏朝纪年的讨论。</span>
+            </div>
+            <div class="contrib-item">
+              <span class="contrib-date">06-09</span>
+              <span class="contrib-text">创建了条目草稿“淮河文化”。</span>
+            </div>
+            <div class="contrib-item">
+              <span class="contrib-date">06-02</span>
+              <span class="contrib-text">修订了 <a href="/wiki/qm.html">中国历史</a> 中“少康中兴”段落的措辞。</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <div class="footer-card">
+        <div class="container">
+          <div class="footer-brand">
+            <div>
+              <p>版权所有 &copy; 2026 - 现在。</p>
+              <p>本站的全部文字在 CC BY-SA 4.0 之条款下提供。</p>
+            </div>
+            <div class="footer-logo">
+              <img src="/images/main-logo.svg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

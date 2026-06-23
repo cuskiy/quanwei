@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 全维百科</title>
+    <link rel="stylesheet" href="/styles/tokens.css">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/components.css">
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <section>
+          <div class="brand">
+            <img class="web-logo" src="/images/web-logo.svg">
+            <img class="main-logo" src="/images/main-logo.svg">
+          </div>
+        </section>
+        <section class="search-section">
+          <form class="search-form" action="/search" method="get" role="search">
+            <input type="search" name="q" class="search-input" placeholder="搜索你想了解的条目" aria-label="搜索" autocomplete="off">
+            <button type="submit" class="search-button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span>搜索</span></button>
+          </form>
+        </section>
+        <section class="recommend-section">
+          <h2 class="recommend-title">推荐条目</h2>
+          <div class="recommend-scroll">
+            <a class="recommend-card" href="wiki/qm.html">
+              <div class="card-media">
+                <img src="images/qm.jpg">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">中国历史</h3>
+                <p class="card-desc">五千年文明，生生不息</p>
+              </div>
+            </a>
+            <a class="recommend-card" href="wiki/bb.html">
+              <div class="card-media">
+                <img src="images/bb.jpg">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">蚌埠</h3>
+                <p class="card-desc">淮畔明珠之城</p>
+              </div>
+            </a>
+            <a class="recommend-card" href="wiki/mc.html">
+              <div class="card-media">
+                <img src="images/mc.jpg">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">我的世界（Minecraft）</h3>
+                <p class="card-desc">方块世界，创造与生存冒险</p>
+              </div>
+            </a>
+            <a class="recommend-card" href="#">
+              <div class="card-media">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">标题</h3>
+                <p class="card-desc">描述文本</p>
+              </div>
+            </a>
+            <a class="recommend-card" href="#">
+              <div class="card-media">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">标题</h3>
+                <p class="card-desc">描述文本</p>
+              </div>
+            </a>
+            <a class="recommend-card" href="#">
+              <div class="card-media">
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">标题</h3>
+                <p class="card-desc">描述文本</p>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section class="history-today">
+          <h2 class="history-title">历史上的今天<span class="history-date">六月二十二日</span>
+          </h2>
+          <div class="history-card">
+            <dl class="history-list">
+              <div class="history-item">
+                <dt>1941</dt>
+                <dd>
+                <p>纳粹德国撕毁《苏德互不侵犯条约》，发动“巴巴罗萨行动”，大规模入侵苏联，苏德战争爆发。</p>
+                </dd>
+              </div>
+              <div class="history-item">
+                <dt>1986</dt>
+                <dd>
+                <p>墨西哥世界杯四分之一决赛，阿根廷队马拉多纳上演“上帝之手”与连过五人的“世纪最佳进球”，最终阿根廷2∶1淘汰英格兰。</p>
+                </dd>
+              </div>
+              <div class="history-item">
+                <dt>1940</dt>
+                <dd>
+                <p>法国与德国签署第二次贡比涅停战协定，法国正式投降，贝当政权随后成立维希政府。</p>
+                </dd>
+              </div>
+              <div class="history-item">
+                <dt>1978</dt>
+                <dd>
+                <p>美国天文学家詹姆斯·克里斯蒂发现冥王星的卫星冥卫一（卡戎）。</p>
+                </dd>
+              </div>
+              <div class="history-item">
+                <dt>2012</dt>
+                <dd>
+                <p>巴拉圭议会投票通过对总统费尔南多·卢戈的弹劾案，副总统佛朗哥接任总统。</p>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <div class="footer-card">
+        <div class="container">
+          <h2>更多链接</h2>
+          <div class="footer-links">
+            <p><a href="/">网站首页</a> / <a href="/category.html">历史新闻</a> / <a href="/login.html">用户中心</a></p>
+          </div>
+          <div class="footer-brand">
+            <div>
+              <p>版权所有 &copy; 2026 - 现在。</p>
+              <p>本站的全部文字在 CC BY-SA 4.0 之条款下提供。</p>
+            </div>
+            <div class="footer-logo">
+              <img src="/images/main-logo.svg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
